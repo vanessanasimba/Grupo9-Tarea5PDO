@@ -53,7 +53,6 @@ CREATE SEQUENCE public.producto_id_seq
     NO MAXVALUE
     CACHE 1;
 
-
 ALTER TABLE public.producto_id_seq OWNER TO postgres;
 
 --
